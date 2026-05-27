@@ -1,0 +1,19 @@
+# Compiled class files - DO NOT compile in src directory!
+src/**/*.class
+
+# All class files should be in bin directory
+*.class
+
+# Log files
+*.log
+
+# Build directory (this is where .class files belong)
+# bin/
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db

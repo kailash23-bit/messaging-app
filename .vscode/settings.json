@@ -1,0 +1,14 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "files.exclude": {
+        "src/**/*.class": true
+    },
+    "files.watcherExclude": {
+        "src/**/*.class": true
+    },
+    "java.compile.nullAnalysis.mode": "automatic"
+}

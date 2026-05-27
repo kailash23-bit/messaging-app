@@ -1,0 +1,4 @@
+﻿#Server Configuration Template
+#Replace these values with your actual server details
+server.ip=localhost
+server.port=1212
